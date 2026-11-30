@@ -1231,5 +1231,34 @@
    "MELAWAN_MUSIM_TANPA_STRUKTUR"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-11-30T14|LTC",
+  "d": "2026-11-30T14",
+  "aset": "LTC",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-11-30T14|XAUT",
+  "d": "2026-11-30T14",
+  "aset": "XAUT",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 3
  }
 ]
