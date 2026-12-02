@@ -1309,5 +1309,61 @@
    "SUMBER_BUKAN_PERP"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-02T03|PEPE",
+  "d": "2026-12-02T03",
+  "aset": "PEPE",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 2
+ },
+ {
+  "id": "2026-12-02T03|XRP",
+  "d": "2026-12-02T03",
+  "aset": "XRP",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 2
+ },
+ {
+  "id": "2026-12-02T03|ANTB",
+  "d": "2026-12-02T03",
+  "aset": "ANTB",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 2
+ },
+ {
+  "id": "2026-12-02T03|ADA",
+  "d": "2026-12-02T03",
+  "aset": "ADA",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 2
  }
 ]
