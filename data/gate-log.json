@@ -1365,5 +1365,29 @@
    "BTC_TIDAK_TERSEDIA"
   ],
   "skor": 2
+ },
+ {
+  "id": "2026-12-03T04|HYPE",
+  "d": "2026-12-03T04",
+  "aset": "HYPE",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 2
+ },
+ {
+  "id": "2026-12-03T04|LINK",
+  "d": "2026-12-03T04",
+  "aset": "LINK",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP"
+  ],
+  "skor": 3
  }
 ]
