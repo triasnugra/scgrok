@@ -1429,5 +1429,19 @@
    "BTC_TIDAK_TERSEDIA"
   ],
   "skor": 2
+ },
+ {
+  "id": "2026-12-05T03|XAUT",
+  "d": "2026-12-05T03",
+  "aset": "XAUT",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 3
  }
 ]
