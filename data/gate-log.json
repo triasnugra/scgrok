@@ -1443,5 +1443,20 @@
    "MELAWAN_MUSIM_TANPA_STRUKTUR"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-06T02|HBAR",
+  "d": "2026-12-06T02",
+  "aset": "HBAR",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_LEBAR",
+   "TP_BUKAN_SCALP",
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 3
  }
 ]
