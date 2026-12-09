@@ -1551,5 +1551,54 @@
    "SETUP_BASI_TP_SUDAH_TERSENTUH"
   ],
   "skor": 2
+ },
+ {
+  "id": "2026-12-09T15|SOL",
+  "d": "2026-12-09T15",
+  "aset": "SOL",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 5
+ },
+ {
+  "id": "2026-12-09T15|NEAR",
+  "d": "2026-12-09T15",
+  "aset": "NEAR",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-09T15|XAUT",
+  "d": "2026-12-09T15",
+  "aset": "XAUT",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 4
+ },
+ {
+  "id": "2026-12-09T15|DOGE",
+  "d": "2026-12-09T15",
+  "aset": "DOGE",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 3
  }
 ]
