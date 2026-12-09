@@ -1539,5 +1539,17 @@
    "SUMBER_BUKAN_PERP"
   ],
   "skor": 5
+ },
+ {
+  "id": "2026-12-09T01|NEAR",
+  "d": "2026-12-09T01",
+  "aset": "NEAR",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 2
  }
 ]
