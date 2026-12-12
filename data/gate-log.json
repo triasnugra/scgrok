@@ -1653,5 +1653,34 @@
    "BTC_MENYERANG"
   ],
   "skor": 2
+ },
+ {
+  "id": "2026-12-12T06|ZEC",
+  "d": "2026-12-12T06",
+  "aset": "ZEC",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 2
+ },
+ {
+  "id": "2026-12-12T06|MSTRB",
+  "d": "2026-12-12T06",
+  "aset": "MSTRB",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 2
  }
 ]
