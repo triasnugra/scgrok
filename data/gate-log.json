@@ -1869,5 +1869,34 @@
    "BTC_MENYERANG"
   ],
   "skor": 2
+ },
+ {
+  "id": "2026-12-16T17|SOXSB",
+  "d": "2026-12-16T17",
+  "aset": "SOXSB",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "BTC_MENYERANG"
+  ],
+  "skor": 2
+ },
+ {
+  "id": "2026-12-16T17|ANTB",
+  "d": "2026-12-16T17",
+  "aset": "ANTB",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 3
  }
 ]
