@@ -1973,5 +1973,41 @@
    "SETUP_BASI_TP_SUDAH_TERSENTUH"
   ],
   "skor": 2
+ },
+ {
+  "id": "2026-12-17T22|ETH",
+  "d": "2026-12-17T22",
+  "aset": "ETH",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-17T22|BNB",
+  "d": "2026-12-17T22",
+  "aset": "BNB",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 2
+ },
+ {
+  "id": "2026-12-17T22|SNDKB",
+  "d": "2026-12-17T22",
+  "aset": "SNDKB",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 4
  }
 ]
