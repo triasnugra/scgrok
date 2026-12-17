@@ -1898,5 +1898,55 @@
    "MELAWAN_MUSIM_TANPA_STRUKTUR"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-16T23|BNB",
+  "d": "2026-12-16T23",
+  "aset": "BNB",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-16T23|ZEC",
+  "d": "2026-12-16T23",
+  "aset": "ZEC",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 1
+ },
+ {
+  "id": "2026-12-16T23|NEAR",
+  "d": "2026-12-16T23",
+  "aset": "NEAR",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 2
+ },
+ {
+  "id": "2026-12-16T23|UNI",
+  "d": "2026-12-16T23",
+  "aset": "UNI",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 2
  }
 ]
