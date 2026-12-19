@@ -2063,5 +2063,17 @@
    "SETUP_BASI_TP_SUDAH_TERSENTUH"
   ],
   "skor": 1
+ },
+ {
+  "id": "2026-12-19T00|BNB",
+  "d": "2026-12-19T00",
+  "aset": "BNB",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 4
  }
 ]
