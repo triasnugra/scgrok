@@ -2075,5 +2075,43 @@
    "SETUP_BASI_TP_SUDAH_TERSENTUH"
   ],
   "skor": 4
+ },
+ {
+  "id": "2026-12-19T17|XRP",
+  "d": "2026-12-19T17",
+  "aset": "XRP",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 4
+ },
+ {
+  "id": "2026-12-19T17|BNB",
+  "d": "2026-12-19T17",
+  "aset": "BNB",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 4
+ },
+ {
+  "id": "2026-12-19T17|TRX",
+  "d": "2026-12-19T17",
+  "aset": "TRX",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 2
  }
 ]
