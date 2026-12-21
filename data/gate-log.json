@@ -2136,5 +2136,19 @@
    "SUMBER_BUKAN_PERP"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-21T17|XAUT",
+  "d": "2026-12-21T17",
+  "aset": "XAUT",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 2
  }
 ]
