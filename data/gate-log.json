@@ -2282,5 +2282,86 @@
    "MELAWAN_MUSIM_TANPA_STRUKTUR"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-22T20|NEAR",
+  "d": "2026-12-22T20",
+  "aset": "NEAR",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 4
+ },
+ {
+  "id": "2026-12-22T20|ENA",
+  "d": "2026-12-22T20",
+  "aset": "ENA",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP"
+  ],
+  "skor": 4
+ },
+ {
+  "id": "2026-12-22T20|ANTB",
+  "d": "2026-12-22T20",
+  "aset": "ANTB",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-22T20|ADA",
+  "d": "2026-12-22T20",
+  "aset": "ADA",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 4
+ },
+ {
+  "id": "2026-12-22T20|UNI",
+  "d": "2026-12-22T20",
+  "aset": "UNI",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 4
+ },
+ {
+  "id": "2026-12-22T20|SUI",
+  "d": "2026-12-22T20",
+  "aset": "SUI",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 4
  }
 ]
