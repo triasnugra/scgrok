@@ -2637,5 +2637,33 @@
    "BTC_MENYERANG"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-24T16|UNI",
+  "d": "2026-12-24T16",
+  "aset": "UNI",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-24T16|SUI",
+  "d": "2026-12-24T16",
+  "aset": "SUI",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "BTC_TIDAK_TERSEDIA"
+  ],
+  "skor": 3
  }
 ]
