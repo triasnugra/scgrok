@@ -2883,5 +2883,46 @@
    "SUMBER_BUKAN_PERP"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-27T18|LTC",
+  "d": "2026-12-27T18",
+  "aset": "LTC",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-27T18|ADA",
+  "d": "2026-12-27T18",
+  "aset": "ADA",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-27T18|PEPE",
+  "d": "2026-12-27T18",
+  "aset": "PEPE",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 4
  }
 ]
