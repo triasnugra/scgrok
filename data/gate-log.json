@@ -2964,5 +2964,20 @@
    "SETUP_BASI_TP_SUDAH_TERSENTUH"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-28T16|XAUT",
+  "d": "2026-12-28T16",
+  "aset": "XAUT",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 3
  }
 ]
