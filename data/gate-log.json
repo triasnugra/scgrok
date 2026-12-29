@@ -2979,5 +2979,20 @@
    "MELAWAN_MUSIM_TANPA_STRUKTUR"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-29T00|UNI",
+  "d": "2026-12-29T00",
+  "aset": "UNI",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 2
  }
 ]
