@@ -3384,5 +3384,57 @@
    "BTC_MENYERANG"
   ],
   "skor": 3
+ },
+ {
+  "id": "2026-12-31T09|ENA",
+  "d": "2026-12-31T09",
+  "aset": "ENA",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "BTC_MENYERANG"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-31T09|SUI",
+  "d": "2026-12-31T09",
+  "aset": "SUI",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "BTC_MENYERANG"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-31T09|TRX",
+  "d": "2026-12-31T09",
+  "aset": "TRX",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR",
+   "BTC_MENYERANG"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-31T09|LINK",
+  "d": "2026-12-31T09",
+  "aset": "LINK",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "BTC_MENYERANG"
+  ],
+  "skor": 2
  }
 ]
