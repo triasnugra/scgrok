@@ -3329,5 +3329,60 @@
    "SUMBER_BUKAN_PERP"
   ],
   "skor": 6
+ },
+ {
+  "id": "2026-12-31T01|SOL",
+  "d": "2026-12-31T01",
+  "aset": "SOL",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR",
+   "BTC_MENYERANG"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-31T01|BNB",
+  "d": "2026-12-31T01",
+  "aset": "BNB",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR",
+   "BTC_MENYERANG"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-31T01|SOXLB",
+  "d": "2026-12-31T01",
+  "aset": "SOXLB",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-31T01|SUI",
+  "d": "2026-12-31T01",
+  "aset": "SUI",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH",
+   "BTC_MENYERANG"
+  ],
+  "skor": 3
  }
 ]
