@@ -3436,5 +3436,57 @@
    "BTC_MENYERANG"
   ],
   "skor": 2
+ },
+ {
+  "id": "2026-12-31T17|HYPE",
+  "d": "2026-12-31T17",
+  "aset": "HYPE",
+  "arah": "SHORT",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 4
+ },
+ {
+  "id": "2026-12-31T17|HOME",
+  "d": "2026-12-31T17",
+  "aset": "HOME",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_LEBAR",
+   "TP_BUKAN_SCALP",
+   "SUMBER_BUKAN_PERP",
+   "ENTRY_TERLALU_JAUH"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-31T17|SUI",
+  "d": "2026-12-31T17",
+  "aset": "SUI",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2026-12-31T17|AVAX",
+  "d": "2026-12-31T17",
+  "aset": "AVAX",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 4
  }
 ]
