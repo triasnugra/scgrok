@@ -3488,5 +3488,18 @@
    "SETUP_BASI_TP_SUDAH_TERSENTUH"
   ],
   "skor": 4
+ },
+ {
+  "id": "2027-01-01T07|AVAX",
+  "d": "2027-01-01T07",
+  "aset": "AVAX",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "MELAWAN_MUSIM_TANPA_STRUKTUR"
+  ],
+  "skor": 2
  }
 ]
