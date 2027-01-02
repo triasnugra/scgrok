@@ -3514,5 +3514,30 @@
    "MELAWAN_MUSIM_TANPA_STRUKTUR"
   ],
   "skor": 2
+ },
+ {
+  "id": "2027-01-02T05|ETH",
+  "d": "2027-01-02T05",
+  "aset": "ETH",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 3
+ },
+ {
+  "id": "2027-01-02T05|AAVE",
+  "d": "2027-01-02T05",
+  "aset": "AAVE",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "VOLUME_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 3
  }
 ]
