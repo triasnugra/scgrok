@@ -3539,5 +3539,18 @@
    "SETUP_BASI_TP_SUDAH_TERSENTUH"
   ],
   "skor": 3
+ },
+ {
+  "id": "2027-01-02T12|ETH",
+  "d": "2027-01-02T12",
+  "aset": "ETH",
+  "arah": "LONG",
+  "v": "TOLAK",
+  "alasan": [
+   "SL_TERLALU_TIPIS",
+   "SUMBER_BUKAN_PERP",
+   "SETUP_BASI_TP_SUDAH_TERSENTUH"
+  ],
+  "skor": 3
  }
 ]
